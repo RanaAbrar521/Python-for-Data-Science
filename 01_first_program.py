@@ -1,2 +1,2 @@
 print("Rana")
-print("we are learning with rana ibrar")
+print("we are learning with Rana Ibrar")
